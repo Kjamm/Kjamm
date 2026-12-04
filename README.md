@@ -1,7 +1,7 @@
 <!-- All profile content is rendered inline. No Pages dependency. -->
 <div align="center">
 
-<img src="assets/profile-readme/header.svg" alt="Kjamm — Molecular intelligence. Computational biology × Machine learning." width="100%">
+<img src="assets/profile-readme/header.svg" alt="Kjamm — BIO intelligence. Computational biology × Machine learning." width="100%">
 <br>
 <a href="https://www.rcsb.org/structure/3L2C"><img src="assets/profile-readme/foxo4-panel.gif" alt="Rotating FOXO4 experimental Cα cartoon, PDB 3L2C, chain A, 85 residues 93–177, 1.87 Å. DNA excluded; domain only. Click for PDB source." width="100%"></a>
 <br>
