@@ -1,35 +1,20 @@
+<!-- All profile content is rendered inline. No Pages dependency. -->
 <div align="center">
-  <a href="https://kjamm.github.io/Kjamm/"><img src="assets/header.svg" width="100%" alt="Molecular intelligence"></a>
-  <p><a href="https://kjamm.github.io/Blog/">Portfolio &amp; Blog ↗</a> · <a href="https://kjamm.github.io/Kjamm/">FOXO4 Explorer ↗</a> · <a href="#research-interests">Research Interests</a> · <a href="#selected-projects">Projects</a></p>
+
+<img src="assets/profile-readme/header.svg" alt="Kjamm — Molecular intelligence. Computational biology × Machine learning." width="100%">
+<br>
+<a href="https://www.rcsb.org/structure/3L2C"><img src="assets/profile-readme/foxo4-panel.gif" alt="Rotating FOXO4 experimental Cα cartoon, PDB 3L2C, chain A, 85 residues 93–177, 1.87 Å. DNA excluded; domain only. Click for PDB source." width="100%"></a>
+<br>
+<img src="assets/profile-readme/research.svg" alt="Research interests: Protein Design: AI-driven protein &amp; peptide design; PPI Affinity Prediction: Binding, interfaces &amp; hotspots; Deep Learning: Neural representations of proteins; Machine Learning: Prediction &amp; optimization; Bioinformatics Software: Reproducible tools &amp; workflows; Drug Discovery: Structure-guided discovery" width="100%">
+<br>
+<img src="assets/profile-readme/projects.svg" alt="Selected repositories" width="100%">
+<br>
+<a href="https://github.com/Kjamm/HotspotFinder"><img src="assets/profile-readme/HotspotFinder.svg" alt="HotspotFinder — Interface analysis &amp; hotspot identification" width="49%"></a>
+<a href="https://github.com/Kjamm/pdb2mcsm"><img src="assets/profile-readme/pdb2mcsm.svg" alt="pdb2mcsm — Protein structure preparation" width="49%"></a>
+<br>
+<a href="https://github.com/Kjamm/Microbiome_Analysis"><img src="assets/profile-readme/Microbiome_Analysis.svg" alt="Microbiome_Analysis — Microbiome analysis &amp; visualization" width="49%"></a>
+<a href="https://github.com/Kjamm/NOTAI"><img src="assets/profile-readme/NOTAI.svg" alt="NOTAI — AI-assisted note-taking" width="49%"></a>
+<br>
+<a href="https://kjamm.github.io/Blog/"><img src="assets/profile-readme/portfolio.svg" alt="Visit my portfolio and blog" width="100%"></a>
+
 </div>
-
-## Protein Explorer
-
-**Human FOXO4 · PDB [3L2C](https://www.rcsb.org/structure/3L2C) · 1.87 Å**
-
-[Explore the experimental FOXO4 structure in 3D ↗](https://kjamm.github.io/Kjamm/)
-
-<p align="center"><a href="https://kjamm.github.io/Kjamm/"><img src="assets/foxo4.gif" width="100%" alt="Rotating FOXO4 experimental structure, PDB 3L2C"></a></p>
-
-Only the protein (author chain A, observed residues 93–177) of the DNA-bound forkhead domain is displayed. The cartoon uses experimental Cα coordinates and the deposited secondary structure annotations.
-
-## Research Interests
-
-| Molecular systems | Computational intelligence |
-| --- | --- |
-| Protein Design | Deep Learning |
-| PPI Affinity Prediction | Machine Learning |
-| Drug Discovery | Bioinformatics Software |
-
-## Selected Projects
-
-<div align="center">
-  <a href="https://github.com/Kjamm/HotspotFinder"><img src="assets/HotspotFinder.svg" alt="HotspotFinder" width="49%"></a>
-  <a href="https://github.com/Kjamm/pdb2mcsm"><img src="assets/pdb2mcsm.svg" alt="pdb2mcsm" width="49%"></a>
-  <a href="https://github.com/Kjamm/Microbiome_Analysis"><img src="assets/Microbiome_Analysis.svg" alt="Microbiome_Analysis" width="49%"></a>
-  <a href="https://github.com/Kjamm/NOTAI"><img src="assets/NOTAI.svg" alt="NOTAI" width="49%"></a>
-</div>
-
-## Portfolio
-
-[Visit my portfolio and blog ↗](https://kjamm.github.io/Blog/)
